@@ -7,9 +7,10 @@ Install: open the newest release under **Releases**, download the `.apk` file on
 The source code is not published here.
 
 ## Third-party parts inside the app
+Each line was checked on 17/12/2026 against the part's own licence file (or the licence its Maven package declares).
 - RIFE ncnn Vulkan port (nihui/rife-ncnn-vulkan), MIT licence; RIFE v4.6 model (hzwer/Practical-RIFE), MIT licence
 - ncnn (Tencent), BSD 3-Clause licence
-- LAME 3.100 MP3 encoder, GNU LGPL v2 (built as its own library `libcvelame.so`); source: https://downloads.sourceforge.net/project/lame/lame/3.100/lame-3.100.tar.gz
-- YOLOX (Megvii), Apache License 2.0; RTMPose (OpenMMLab); OSNet, MIT licence; YuNet (OpenCV Zoo), MIT licence
+- LAME 3.100 MP3 encoder (www.mp3dev.org), GNU Library General Public License version 2, built unchanged as its own library `libcvelame.so`; source: https://downloads.sourceforge.net/project/lame/lame/3.100/lame-3.100.tar.gz
+- YOLOX (Megvii), Apache License 2.0; RTMPose (OpenMMLab mmpose), Apache License 2.0; OSNet (deep-person-reid), MIT licence; YuNet (OpenCV Zoo), MIT licence
 - ONNX Runtime (Microsoft), MIT licence; LiteRT (Google), Apache License 2.0; AndroidX, Jetpack Compose, Media3, Kotlin coroutines, Apache License 2.0
 - Material Symbols Rounded icons (google/material-design-icons), Apache License 2.0
